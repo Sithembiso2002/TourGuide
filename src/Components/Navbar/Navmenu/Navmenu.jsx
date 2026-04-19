@@ -280,21 +280,20 @@ function Navmenu({ menuOpen, toggleMenu}) {
         setPagesOpen(!pagesOpen);
         setTourguideOpen(false);
       }}
-      className="curso-pointer flex items-center text-lg font-medium">
+      className="cursor-pointer flex items-center text-lg font-medium">
         pages
         <Icon 
         icon="ep:arrow-down-bold"
         width="16"
         height="16"
-        className={`ms-2 transition-transform duration-300-300 $
-          {pagesopen ? "rotate-180" : ""}`}/>
+        className={`ms-2 transition-transform duration-300-300 ${pagesOpen ? "rotate-180" : ""}`}/>
 
       </span>
 
       <ul className={`mt-2 text-white border border-gray-50/10
         shadow-lg rounded-xl transition-all duration-300 z-50 w-fit
         lg:min-w-full min-w-50 ${pagesOpen ? 
-          "opacity-100 visible transtlate-y-0 h-auto" : "opacity-0 invisible h-0"}`}>
+          "opacity-100 visible translate-y-0 h-auto" : "opacity-0 invisible h-0"}`}>
             <li>
               <Link to="/services" className="block px-4 py-2 
               hover:translate-x-1 transition">
@@ -328,22 +327,21 @@ function Navmenu({ menuOpen, toggleMenu}) {
                   icon="ri:arrow-right-s-line"
                   width="20"
                   height="20"
-                  className={`transition-transform $
-                    {tourguidOpen ? "rotate-90" : ""}`}
+                  className={`transition-transform ${tourguidOpen ? "rotate-90" : ""}`}
               />
               </div>
               <ul className={`min-w-52 bg-white/20 text-white
                 overflow-hidden transition-all duration-300
                 ease-in-out ${tourguidOpen ? "max-h-40 opacity-100 translate-y-0" : "max-h-0 opacity-0 translate-y-1"}`}>
                   <li className="border-b border-gray-50/20">
-                  <Link to="/tourguid" className="block px-4
+                  <Link to="/tourguide" className="block px-4
                   py-2 hover:translate-x-1 transition">
                     Tour Guide
                     </Link>
                     </li>
 
                     <li >
-                  <Link to="/tourguid/1" className="block px-4
+                  <Link to="/tourguide/1" className="block px-4
                   py-2 hover:translate-x-1 transition">
                     Tour Guide Details
                     </Link>
