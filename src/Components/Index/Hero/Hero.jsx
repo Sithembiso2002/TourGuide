@@ -2,6 +2,8 @@ import React, { useEffect } from "react";
 
 import Background from "../../../assets/mountains-lake-twilight-reflection-horizon-branches-11570389914xmnqpt3g62.jpg";
 import Background1 from "../../../assets/gyu5.jpg";
+import Cloud1 from "../../../assets/White_Small_Cloud_PNG_Clipart-879.png";
+import Cloud2 from "../../../assets/pngimg.com - cloud_PNG112271.png";
 import Background2 from "../../../assets/jrtutru.jpg";
 import plan from "../../../assets/pngtree-isolated-white-background-vector-icon-of-airplane-travel-routes-vector-png-image_47941946-2609896337.png";
 import heroimg from "../../../assets/ChatGPT Image Apr 19, 2026, 10_58_30 AM.png";
@@ -26,32 +28,36 @@ function Hero() {
   return () => window.removeEventListener("mousemove", handleMove);
 }, []);
   return (
-    <section className="hero relative min-h-screen w-full overflow-hidden bg-black">
+    <section className="hero relative min-h-screen w-full overflow-hidden bg-black pb-10 md:pb-54">
+      <div className="absolute inset-0 z-0">
 
-      {/* LAYER 1: MAIN BACKGROUND (BREATHING ZOOM) */}
-      <div
-        className="absolute inset-0 bg-cover bg-center scale-110 animate-zoomSlow"
-        style={{
-          backgroundImage: `url(${Background})`,
-        }}
-      />
+        {/* LAYER 1: MAIN BACKGROUND (BREATHING ZOOM) */}
+          <div
+            className="absolute inset-0 bg-cover bg-center scale-110 animate-zoomSlow"
+            style={{
+              backgroundImage: `url(${Background})`,
+            }}
+          />
 
-      {/* LAYER 2: FLOATING LIGHT IMAGE */}
-      <img
-        src={Background1}
-        alt="light overlay"
-        className="absolute inset-0 w-full h-full object-cover opacity-40 pointer-events-none animate-floatSlow mix-blend-screen"
-      />
+          {/* LAYER 2: FLOATING LIGHT IMAGE */}
+          <img
+            src={Background1}
+            alt="light overlay"
+            className="absolute inset-0 w-full h-full object-cover opacity-40 pointer-events-none animate-floatSlow mix-blend-screen"
+          />
 
-      {/* LAYER 3: SECONDARY DEPTH LAYER */}
-      <img
-        src={Background2}
-        alt="decorative layer"
-        className="absolute inset-0 w-full h-full object-cover opacity-70 pointer-events-none animate-driftSlow"
-      />
+          {/* LAYER 3: SECONDARY DEPTH LAYER */}
+          <img
+            src={Background2}
+            alt="decorative layer"
+            className="absolute inset-0 w-full h-full object-cover opacity-70 pointer-events-none animate-driftSlow"
+          />
 
-      {/* LAYER 4: CINEMATIC LIGHT GRADIENT */}
-      <div className="absolute inset-0 bg-gradient-to-b from-transparent via-black/10 to-black/70 animate-fadePulse" />
+          {/* LAYER 4: CINEMATIC LIGHT GRADIENT */}
+          <div className="absolute inset-0 bg-gradient-to-b from-transparent via-black/10 to-black/70 animate-fadePulse" />
+
+      </div>
+      
 
       {/* LAYER 5: CONTENT */}
       <div className="relative z-10 mx-auto px-5 sm:px-8 md:px-12 flex items-center min-h-screen">
@@ -67,8 +73,8 @@ function Hero() {
                 </span>
 
             </h3>
-            <h1 className="!font-kaushan font-semibold text-[90px]
-            text-white hero-title">Kingdom In The Sky</h1>
+            <h1 className="!font-kaushan font-semibold text-5xl sm:text-6xl md:text-7xl lg:text-8xl xl:text-[90px] text-white hero-title leading-tight">
+              Kingdom In The Sky</h1>
 
             <div className="mt-5 md:mt-10">
               <p className="text-white pera-text">
@@ -124,9 +130,7 @@ function Hero() {
           
           </div>
 
-        <div className="hero-image w-full xl:w-1/2 relative xl:absolute
-        flex justify-center items-center right-0 xl:right-[35px] xl:bottom-0
-        h-full">
+        <div className="hero-image w-full xl:w-1/2 relative flex justify-center items-center xl:absolute xl:right-[35px] xl:bottom-0 mt-10 xl:mt-0 h-auto">
 
           {/* Image Container with Smart Shadow */}
           <div className="relative flex justify-center items-center w-full">
@@ -176,9 +180,8 @@ function Hero() {
 
           <div
             className="offer flex flex-col items-center justify-center 
-            absolute bottom-[60px] right-[40px] bg-transparent 
-            text-white animate-offerFloat animate-offerTilt"
-          >
+absolute bottom-6 right-4 sm:bottom-10 sm:right-6 md:bottom-[60px] md:right-[40px]
+bg-transparent text-white animate-offerFloat animate-offerTilt">
 
             <span className="text-sm uppercase tracking-widest text-gray-200">
               Get Up To
@@ -200,34 +203,50 @@ function Hero() {
 
         <div className="circle-area">
 
-  
+            
 
-  {/*HEARTBEAT LINE */}
-  <div className="heartbeat">
-  <svg viewBox="0 0 500 100" preserveAspectRatio="none">
-    <path id="ecgPath"
-      d="M0,50 L60,50 L80,20 L100,80 L120,50 L200,50 L220,30 L240,70 L260,50 L500,50"
-    />
+            {/*HEARTBEAT LINE */}
+            <div className="heartbeat">
+            <svg viewBox="0 0 500 100" preserveAspectRatio="none">
+              <path id="ecgPath"
+                d="M0,50 L60,50 L80,20 L100,80 L120,50 L200,50 L220,30 L240,70 L260,50 L500,50"
+              />
 
-    {/* moving circles */}
-    <circle className="pulse-dot" r="3" />
-    <circle className="pulse-dot pulse-dot-2" r="3" />
-  </svg>
-</div>
+              {/* moving circles */}
+              <circle className="pulse-dot" r="3" />
+              <circle className="pulse-dot pulse-dot-2" r="3" />
+            </svg>
+          </div>
 
 
-  {/* SHAPES */}
-  <div className="shape shape-triangle parallax"></div>
-  <div className="shape shape-square parallax"></div>
+            {/* SHAPES */}
+            <div className="shape shape-triangle parallax"></div>
+            <div className="shape shape-square parallax"></div>
 
-  
+            
 
-</div>
+          </div>
 
         </div>
+        
+        {/*end of content*/}
+              </div>
+        {/* CLOUDS LAYER */}
+        <div className="absolute bottom-0 left-0 w-full z-[15] pointer-events-none">
 
-{/*end of content*/}
-      </div>
+          <img
+            src={Cloud1}
+            alt="cloud1"
+            className="cloud1 absolute bottom-0 left-10 w-[280px] md:w-[380px] opacity-80 animate-floatSlow"
+          />
+
+          <img
+            src={Cloud2}
+            alt="cloud2"
+            className="cloud2 absolute bottom-0 right-10 w-[320px] md:w-[420px] opacity-70 animate-floatSlow"
+          />
+
+        </div>
 
     </section>
   );
